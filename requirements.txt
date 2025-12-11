@@ -1,0 +1,10 @@
+streamlit
+tensorflow
+numpy
+pandas
+opencv-python
+scikit-learn
+matplotlib
+plotly
+Pillow
+joblib        # to load climate_predictor.pkl
